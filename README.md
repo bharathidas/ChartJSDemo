@@ -8,7 +8,15 @@
 - Mendix Studio Pro 10.24.17 or newer, web only
 - Includes all five Chart JS widget packages (Area, Bar, Line, Pie and ChartJSTwo)
 - License: MIT
-- Current version: 1.1.0 (release [v1.1.0](https://github.com/bharathidas/ChartJSDemo/releases/tag/v1.1.0))
+- Current version: 1.1.1 (release [v1.1.1](https://github.com/bharathidas/ChartJSDemo/releases/tag/v1.1.1))
+
+## Changes in 1.1.1
+
+- Security: the bundled HTML Element widget is updated from 1.2.2 to 1.2.15, which contains DOMPurify 3.5.1
+  (fixes [GHSA-hrxw-jjj6-2g2j](https://github.com/advisories/GHSA-hrxw-jjj6-2g2j)).
+- Slider 3.0.4, Range Slider 3.0.3 and a patched Data Grid Date Filter: no bundled widget uses
+  `ReactDOM.findDOMNode` anymore.
+- The app model and the charts are the same as in 1.1.0.
 
 ## Changes in 1.1.0
 
